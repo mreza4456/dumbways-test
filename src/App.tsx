@@ -12,7 +12,7 @@ export default function App() {
 
   const avg = students.reduce((sum, s) => sum + s.score, 0) / students.length;
   
-  const above = students.filter(s => s.score > avg).map(s => s.name);
+  const above = students.filter(s => s.score >= 75).map(s => s.name);
 
   const grade = (s: number): string  => s >= 85 ? "A" : s >= 75 ? "B" : s >= 65 ? "C" : s >= 50 ? "D" : "E";
 
